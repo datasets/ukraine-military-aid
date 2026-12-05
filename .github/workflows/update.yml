@@ -1,0 +1,53 @@
+# Re-fetches the Kiel Institute's Ukraine Support Tracker workbook and rebuilds
+# data/*.csv. Kiel publishes a new release every few months; this runs monthly
+# (12th, UTC). The workbook URL changes with each release, so scripts/fetch.mjs
+# reads it off the tracker page. When the data changed it pushes a review branch
+# and opens an issue instead of committing to main, because the README and
+# datapackage.json quote dated figures. The fetch fails loudly on a missing link
+# or a broken download, and the build fails, and nothing is pushed, if a sheet or
+# column it needs moves or the totals stop adding up.
+name: update
+on:
+  schedule:
+    - cron: "17 6 12 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch the Kiel workbook
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: If the data changed, push a review branch and open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Data unchanged; nothing to do"
+            exit 0
+          fi
+          release=$(node -e "console.log(require('./archive/sources.json')[0].release)")
+          branch="refresh/release-${release}-$(date -u +%Y-%m-%d)"
+          if git ls-remote --heads origin | grep -q "refs/heads/refresh/release-${release}-"; then
+            echo "A review branch for release ${release} already exists; not opening another"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data/ archive/
+          git commit -m "Rebuild from Kiel Ukraine Support Tracker release ${release}"
+          git push origin "$branch"
+          git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
+          gh issue create --title "Kiel Ukraine Support Tracker release ${release} on $branch" --body "The monthly refresh found a new Kiel release and pushed the rebuilt data to \`$branch\`. Before merging: update README.md (lede, What stands out, the latest-release table), the datapackage.json description, view descriptions and the static labels in the views (latest totals, end month), the release line in sources, and MIN_MONTHS in scripts/build.mjs; fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"

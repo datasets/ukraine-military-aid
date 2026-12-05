@@ -1,0 +1,629 @@
+{
+  "name": "ukraine-military-aid",
+  "title": "Military Aid to Ukraine by Donor",
+  "description": "Military, financial and humanitarian aid to Ukraine from 41 governments and the EU since 2022, with heavy weapons by system. Military aid allocated tops €195 billion: the US a third, but European donors about 94% since 2025.",
+  "status": "monitored",
+  "keywords": [
+    "military aid to Ukraine",
+    "Ukraine aid by country",
+    "Ukraine Support Tracker",
+    "weapons sent to Ukraine",
+    "HIMARS and Caesar howitzers Ukraine",
+    "aid to Ukraine as share of GDP",
+    "Russia Ukraine war",
+    "Kiel Institute"
+  ],
+  "licenses": [
+    {
+      "name": "Kiel Institute Terms of Use",
+      "title": "Kiel Institute Terms of Use",
+      "path": "https://www.kielinstitut.de/legal-notice/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kiel Institute for the World Economy, Ukraine Support Tracker (Trebesch et al., Kiel Working Paper No. 2218), release 32 covering 24 January 2022 to 31 October 2026",
+      "path": "https://www.kielinstitut.de/research/topics/war-against-ukraine/ukraine-support-tracker/"
+    },
+    {
+      "title": "Ukraine Support Tracker, Dataset Documentation: Definitions, Sources, Methods (version 1.1)",
+      "path": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/Subject_Dossiers_Topics/Ukraine/Ukraine_Support_Tracker/Dataset_Documentation.pdf"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "path": "data/aid-by-donor.csv",
+      "name": "aid-by-donor",
+      "title": "Aid to Ukraine by donor and type: allocated and committed, € billion and % of GDP",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "donor",
+            "type": "string",
+            "description": "Donor government or institution, as named by Kiel. 'EU institutions (Commission and Council)' is the EU's own aid (EU budget, macro-financial assistance, the European Peace Facility and the Ukraine Facility), kept separate from member states."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code; blank for EU institutions."
+          },
+          {
+            "name": "eu_member",
+            "type": "boolean",
+            "description": "EU member state (Kiel's flag)."
+          },
+          {
+            "name": "europe",
+            "type": "boolean",
+            "description": "In geographic Europe (Kiel's flag; includes EU institutions, the UK, Norway, Switzerland and Iceland; Turkiye is false)."
+          },
+          {
+            "name": "military_allocated",
+            "type": "number",
+            "description": "Military aid allocated: weapons, equipment and money earmarked for military use that has been delivered or specified for delivery. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "financial_allocated",
+            "type": "number",
+            "description": "Financial aid allocated (grants, loans, guarantees, swap lines). € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "humanitarian_allocated",
+            "type": "number",
+            "description": "Humanitarian aid allocated (food, medicine, relief items and the like). € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "total_allocated",
+            "type": "number",
+            "description": "Sum of the three allocated types. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "military_committed",
+            "type": "number",
+            "description": "Military aid committed: pledged, including aid not yet specified or delivered. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "financial_committed",
+            "type": "number",
+            "description": "Financial aid committed. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "humanitarian_committed",
+            "type": "number",
+            "description": "Humanitarian aid committed. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "total_committed",
+            "type": "number",
+            "description": "Sum of the three committed types. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "gdp_2021",
+            "type": "number",
+            "description": "Donor GDP in 2021, € billion (Kiel's figure)."
+          },
+          {
+            "name": "military_allocated_pct_gdp",
+            "type": "number",
+            "description": "military_allocated as a percentage of 2021 GDP (computed for this dataset). Blank where GDP is missing."
+          },
+          {
+            "name": "total_allocated_pct_gdp",
+            "type": "number",
+            "description": "total_allocated as a percentage of 2021 GDP (Kiel's figure)."
+          },
+          {
+            "name": "total_committed_pct_gdp",
+            "type": "number",
+            "description": "total_committed as a percentage of 2021 GDP (Kiel's figure)."
+          },
+          {
+            "name": "eu_share_allocated",
+            "type": "number",
+            "description": "The member state's attributed share of aid allocated by EU institutions and the European Investment Bank (Kiel's calculation), € billion. Zero for non-members."
+          },
+          {
+            "name": "total_incl_eu_share_allocated",
+            "type": "number",
+            "description": "total_allocated plus eu_share_allocated, € billion (Kiel's figure)."
+          },
+          {
+            "name": "total_incl_eu_share_allocated_pct_gdp",
+            "type": "number",
+            "description": "total_incl_eu_share_allocated as a percentage of 2021 GDP (Kiel's figure)."
+          },
+          {
+            "name": "military_allocated_rank",
+            "type": "integer",
+            "description": "Rank by military_allocated, 1 = largest (computed for this dataset)."
+          }
+        ],
+        "primaryKey": [
+          "donor"
+        ]
+      }
+    },
+    {
+      "path": "data/aid-by-month.csv",
+      "name": "aid-by-month",
+      "title": "Aid to Ukraine allocated each month, by type and donor group, € billion",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Month in which the aid was allocated (YYYY-MM)."
+          },
+          {
+            "name": "military_allocated",
+            "type": "number",
+            "description": "Military aid allocated in the month, all donors. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "financial_allocated",
+            "type": "number",
+            "description": "Financial aid allocated in the month. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "humanitarian_allocated",
+            "type": "number",
+            "description": "Humanitarian aid allocated in the month. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "total_allocated",
+            "type": "number",
+            "description": "All aid allocated in the month. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "total_committed",
+            "type": "number",
+            "description": "All aid committed (pledged) in the month. Large multi-year pledges make this series spiky. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "us_allocated",
+            "type": "number",
+            "description": "All aid allocated by the United States in the month. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "europe_allocated",
+            "type": "number",
+            "description": "All aid allocated by European donors (geographic Europe, including EU institutions) in the month. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "other_donors_allocated",
+            "type": "number",
+            "description": "All aid allocated by other donors (Canada, Japan, Australia, South Korea and others) in the month. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "military_allocated_us",
+            "type": "number",
+            "description": "Military aid allocated by the United States in the month (Kiel's military total minus its military total without the US). € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "military_allocated_excl_us",
+            "type": "number",
+            "description": "Military aid allocated by all donors except the United States in the month. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "military_allocated_cumulative",
+            "type": "number",
+            "description": "Running total of military_allocated since January 2022. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "military_allocated_us_cumulative",
+            "type": "number",
+            "description": "Running total of military_allocated_us. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          },
+          {
+            "name": "military_allocated_excl_us_cumulative",
+            "type": "number",
+            "description": "Running total of military_allocated_excl_us. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          }
+        ],
+        "primaryKey": [
+          "month"
+        ]
+      }
+    },
+    {
+      "path": "data/military-aid-by-donor-month.csv",
+      "name": "military-aid-by-donor-month",
+      "title": "Military aid to Ukraine allocated by each donor each month, € billion",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "donor",
+            "type": "string",
+            "description": "Donor government or institution, as named by Kiel. 'EU institutions (Commission and Council)' is the EU's own aid (EU budget, macro-financial assistance, the European Peace Facility and the Ukraine Facility), kept separate from member states."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code; blank for EU institutions."
+          },
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Month (YYYY-MM)."
+          },
+          {
+            "name": "military_allocated",
+            "type": "number",
+            "description": "Military aid allocated in the month. Excludes allocations Kiel could not date (about €1.7 billion, mostly Italy and France), so a donor's months can add to less than its total in aid-by-donor. € billion, current prices (Kiel converts each entry to euros at the exchange rate of its month)."
+          }
+        ],
+        "primaryKey": [
+          "donor",
+          "month"
+        ]
+      }
+    },
+    {
+      "path": "data/heavy-weapons-by-donor.csv",
+      "name": "heavy-weapons-by-donor",
+      "title": "Heavy weapons allocated and delivered to Ukraine, by donor and category (units)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "donor",
+            "type": "string",
+            "description": "Donor government."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "western",
+            "type": "boolean",
+            "description": "Kiel's 'Western country' flag. False for former Warsaw Pact members and similar donors (such as Poland, Czechia, Slovakia, Bulgaria and the Baltic states), which mostly gave Soviet-designed weapons from their stocks. Blank where Kiel gives no flag."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Kiel's headline heavy-weapon category: Howitzer (155mm/152mm), Multiple rocket launcher (MLRS), Tank, Air defence missile system (short-, medium- and long-range surface-to-air missile systems) or Infantry fighting vehicle (IFV).",
+            "constraints": {
+              "enum": [
+                "Howitzer (155mm/152mm)",
+                "Multiple rocket launcher (MLRS)",
+                "Tank",
+                "Air defence missile system",
+                "Infantry fighting vehicle (IFV)"
+              ]
+            }
+          },
+          {
+            "name": "units_allocated",
+            "type": "number",
+            "description": "Units allocated (delivered or specified for delivery) with a disclosed number. Can be fractional where several donors jointly funded a batch and Kiel splits it. Entries with an undisclosed number add nothing, so this is a lower bound."
+          },
+          {
+            "name": "units_delivered",
+            "type": "number",
+            "description": "Units whose delivery Kiel could confirm from its sources. A lower bound: many deliveries are not reported."
+          }
+        ],
+        "primaryKey": [
+          "donor",
+          "category"
+        ]
+      }
+    },
+    {
+      "path": "data/heavy-weapon-systems.csv",
+      "name": "heavy-weapon-systems",
+      "title": "Heavy weapons allocated to Ukraine, by donor and system as named by Kiel (units)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "donor",
+            "type": "string",
+            "description": "Donor government."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "weapon_type",
+            "type": "string",
+            "description": "Kiel's item sub-type (for example '155mm howitzer', '227mm MLRS', 'Main Battle Tank (MBT)', 'Armored Personnel Carrier (APC)')."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "The headline category in heavy-weapons-by-donor this row counts towards; blank if none."
+          },
+          {
+            "name": "system",
+            "type": "string",
+            "description": "The system as Kiel names it (for example 'CAESAR artillery howitzer', 'HIMARS 142 multiple rocket launcher', 'Leopard-2A4')."
+          },
+          {
+            "name": "units_allocated",
+            "type": "number",
+            "description": "Units allocated with a disclosed number, summed over Kiel's entries."
+          },
+          {
+            "name": "units_delivered",
+            "type": "number",
+            "description": "Units with confirmed delivery, summed over Kiel's entries."
+          },
+          {
+            "name": "entries",
+            "type": "integer",
+            "description": "Number of Kiel aid entries for this donor and system."
+          },
+          {
+            "name": "entries_number_undisclosed",
+            "type": "integer",
+            "description": "Entries whose number of units was not disclosed (they add nothing to units_allocated)."
+          }
+        ],
+        "primaryKey": [
+          "donor",
+          "weapon_type",
+          "system"
+        ]
+      }
+    },
+    {
+      "path": "data/artillery-by-system.csv",
+      "name": "artillery-by-system",
+      "title": "Howitzers and rocket launchers allocated to Ukraine, by system (units, all donors)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank by units_allocated, 1 = most."
+          },
+          {
+            "name": "system",
+            "type": "string",
+            "description": "Weapon system. Variants of one gun share a name (all M109 versions are 'M109'); Kiel's own names are in heavy-weapon-systems.csv."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Howitzer or Multiple rocket launcher."
+          },
+          {
+            "name": "calibre_mm",
+            "type": "integer",
+            "description": "Calibre in millimetres."
+          },
+          {
+            "name": "units_allocated",
+            "type": "number",
+            "description": "Units allocated with a disclosed number, all donors."
+          },
+          {
+            "name": "units_delivered",
+            "type": "number",
+            "description": "Units with confirmed delivery, all donors."
+          },
+          {
+            "name": "donors",
+            "type": "string",
+            "description": "Donors of this system, separated by '; '."
+          }
+        ],
+        "primaryKey": [
+          "system",
+          "calibre_mm"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "military-aid-by-donor",
+      "title": "Military aid to Ukraine by donor since 2022",
+      "description": "Military aid allocated, € billion, top 15 donors. The US allocated about €65 billion, a third of the €196 billion total. Germany (€25 billion), the UK (€17 billion) and the EU's own institutions (€16 billion) follow; European donors together allocated nearly two-thirds.",
+      "resourceName": "aid-by-donor",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 200,
+        "filter": {
+          "field": "military_allocated_rank",
+          "lte": 15
+        },
+        "x": {
+          "label": "€ billion",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            70
+          ]
+        },
+        "y": {
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "military_allocated",
+            "y": "donor",
+            "fill": "#111827",
+            "sort": "military_allocated"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "military_allocated": 64.96,
+                "donor": "United States",
+                "label": "€65bn"
+              }
+            ],
+            "x": "military_allocated",
+            "y": "donor",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 4,
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    {
+      "name": "military-aid-over-time",
+      "title": "Military aid to Ukraine since 2022: US and the rest",
+      "description": "Cumulative military aid allocated, € billion. Until early 2025 the US and all other donors allocated about the same. US allocations then all but stopped at about €65 billion, while other donors, mostly European, kept going and passed €125 billion by late 2026.",
+      "resourceName": "aid-by-month",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 56,
+        "dateFields": [
+          "month"
+        ],
+        "y": {
+          "label": "€ billion, cumulative",
+          "tickFormat": ",d",
+          "grid": true,
+          "domain": [
+            0,
+            140
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "month",
+            "y": "military_allocated_us_cumulative",
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "line",
+            "x": "month",
+            "y": "military_allocated_excl_us_cumulative",
+            "stroke": "#111827"
+          },
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "month": "2025-01-01"
+              }
+            ],
+            "x": "month",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2025-01-01",
+                "y": 136,
+                "label": "New US administration (Jan 2025)"
+              }
+            ],
+            "x": "month",
+            "y": "y",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 6,
+            "fontSize": 11
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2026-10-01",
+                "military_allocated_excl_us_cumulative": 129.32,
+                "label": "All other donors: about €130bn"
+              }
+            ],
+            "x": "month",
+            "y": "military_allocated_excl_us_cumulative",
+            "text": "label",
+            "textAnchor": "end",
+            "dy": -10,
+            "fontSize": 11
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2026-10-01",
+                "military_allocated_us_cumulative": 64.96,
+                "label": "United States: about €65bn"
+              }
+            ],
+            "x": "month",
+            "y": "military_allocated_us_cumulative",
+            "text": "label",
+            "textAnchor": "end",
+            "dy": -10,
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    {
+      "name": "artillery-by-system",
+      "title": "Howitzers and rocket launchers allocated to Ukraine",
+      "description": "Units allocated (grey) and confirmed delivered (black), top 12 systems, all donors. The M777 leads with about 190, then the M109 (about 140) and the Caesar (74: France 54, Denmark 19, Luxembourg 1). HIMARS counts 44. Counts are lower bounds: many entries give no number.",
+      "resourceName": "artillery-by-system",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 100,
+        "filter": {
+          "field": "rank",
+          "lte": 12
+        },
+        "x": {
+          "label": "Units",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            200
+          ]
+        },
+        "y": {
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "units_allocated",
+            "y": "system",
+            "fill": "#8b929d",
+            "sort": "units_allocated"
+          },
+          {
+            "type": "barX",
+            "x": "units_delivered",
+            "y": "system",
+            "fill": "#111827"
+          }
+        ]
+      }
+    }
+  ]
+}

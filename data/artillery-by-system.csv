@@ -1,0 +1,25 @@
+rank,system,type,calibre_mm,units_allocated,units_delivered,donors
+1,M777,Howitzer,155,193,190,Australia; Canada; United States
+2,M109,Howitzer,155,141,111,Denmark; Germany; Italy; Latvia; Norway; United Kingdom; United States
+3,Caesar,Howitzer,155,74,49,Denmark; France; Luxembourg
+4,L119,Howitzer,105,72,72,United Kingdom
+5,Unnamed 105mm howitzer,Howitzer,105,72,20,United States
+6,AS-90,Howitzer,155,66,60,United Kingdom
+7,PzH 2000,Howitzer,155,58,39,Germany; Italy; Netherlands
+8,RCH 155,Howitzer,155,54,0,Germany
+9,Archer,Howitzer,155,44,26,Sweden
+10,HIMARS,Multiple rocket launcher,227,44,35,Germany; United States
+11,FH70,Howitzer,155,34,10,Estonia; Italy
+12,D-30,Howitzer,122,33,9,Estonia
+13,M101,Howitzer,105,27,9,Lithuania; Portugal
+14,M270,Multiple rocket launcher,227,23,13,France; Italy; Norway; United Kingdom
+15,Bohdana,Howitzer,155,18,18,Denmark
+16,Krab,Howitzer,155,18,18,Poland
+17,Zuzana 2,Howitzer,155,16,2,Denmark; Germany; Norway
+18,Dita,Howitzer,155,15,0,Netherlands
+19,TRF1,Howitzer,155,15,6,France
+20,Dana,Howitzer,152,13,13,Czechia
+21,RM-70,Multiple rocket launcher,122,12,12,Czechia
+22,M50,Howitzer,105,9,9,Lithuania
+23,Mod 56,Howitzer,105,6,6,Spain
+24,MARS II,Multiple rocket launcher,127,5,5,Germany

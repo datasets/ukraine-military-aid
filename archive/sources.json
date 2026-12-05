@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/e5f7a02a-009d-4147-9ff5-3b970411aa97-Ukraine_Support_Tracker__Release_32.xlsx",
+    "file": "kiel-ukraine-support-tracker.xlsx",
+    "retrieved": "2026-12-05",
+    "bytes": 13763502,
+    "sha256": "d3e1bac6fa333d45e1c31f368adcd5ddc7d11fb6e14672816d075625f55a0389",
+    "release": "32"
+  },
+  {
+    "url": "https://www.kielinstitut.de/research/topics/war-against-ukraine/ukraine-support-tracker/",
+    "file": "kiel-ukraine-support-tracker-page.html",
+    "retrieved": "2026-12-05",
+    "bytes": 163283,
+    "sha256": "5c155c230eaa79bfab370f80996058142b713930436d5548630c173f7a122519"
+  },
+  {
+    "url": "https://www.kielinstitut.de/legal-notice/",
+    "file": "kiel-legal-notice.html",
+    "retrieved": "2026-12-05",
+    "bytes": 99292,
+    "sha256": "08677d99daafa0edb1edc751ca2f1a8f90fb52ab8e6935e7af5674d1e35f4203"
+  }
+]

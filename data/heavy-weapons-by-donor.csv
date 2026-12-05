@@ -1,0 +1,206 @@
+donor,iso3,western,category,units_allocated,units_delivered
+Australia,AUS,true,Howitzer (155mm/152mm),6,6
+Australia,AUS,true,Multiple rocket launcher (MLRS),0,0
+Australia,AUS,true,Tank,49,49
+Australia,AUS,true,Air defence missile system,0,0
+Australia,AUS,true,Infantry fighting vehicle (IFV),0,0
+Austria,AUT,true,Howitzer (155mm/152mm),0,0
+Austria,AUT,true,Multiple rocket launcher (MLRS),0,0
+Austria,AUT,true,Tank,0,0
+Austria,AUT,true,Air defence missile system,0,0
+Austria,AUT,true,Infantry fighting vehicle (IFV),0,0
+Belgium,BEL,true,Howitzer (155mm/152mm),0,0
+Belgium,BEL,true,Multiple rocket launcher (MLRS),0,0
+Belgium,BEL,true,Tank,1,0
+Belgium,BEL,true,Air defence missile system,0,0
+Belgium,BEL,true,Infantry fighting vehicle (IFV),0,0
+Bulgaria,BGR,false,Howitzer (155mm/152mm),0,0
+Bulgaria,BGR,false,Multiple rocket launcher (MLRS),0,0
+Bulgaria,BGR,false,Tank,0,0
+Bulgaria,BGR,false,Air defence missile system,0,0
+Bulgaria,BGR,false,Infantry fighting vehicle (IFV),0,0
+Canada,CAN,true,Howitzer (155mm/152mm),4,4
+Canada,CAN,true,Multiple rocket launcher (MLRS),0,0
+Canada,CAN,true,Tank,8,8
+Canada,CAN,true,Air defence missile system,1,1
+Canada,CAN,true,Infantry fighting vehicle (IFV),0,0
+Croatia,HRV,false,Howitzer (155mm/152mm),0,0
+Croatia,HRV,false,Multiple rocket launcher (MLRS),0,0
+Croatia,HRV,false,Tank,0,0
+Croatia,HRV,false,Air defence missile system,0,0
+Croatia,HRV,false,Infantry fighting vehicle (IFV),0,0
+Cyprus,CYP,true,Howitzer (155mm/152mm),0,0
+Cyprus,CYP,true,Multiple rocket launcher (MLRS),0,0
+Cyprus,CYP,true,Tank,0,0
+Cyprus,CYP,true,Air defence missile system,0,0
+Cyprus,CYP,true,Infantry fighting vehicle (IFV),0,0
+Czechia,CZE,false,Howitzer (155mm/152mm),13,13
+Czechia,CZE,false,Multiple rocket launcher (MLRS),12,12
+Czechia,CZE,false,Tank,62,62
+Czechia,CZE,false,Air defence missile system,16,16
+Czechia,CZE,false,Infantry fighting vehicle (IFV),131,131
+Denmark,DNK,true,Howitzer (155mm/152mm),42.33,37
+Denmark,DNK,true,Multiple rocket launcher (MLRS),0,0
+Denmark,DNK,true,Tank,94,67
+Denmark,DNK,true,Air defence missile system,0,0
+Denmark,DNK,true,Infantry fighting vehicle (IFV),100,80
+Estonia,EST,false,Howitzer (155mm/152mm),24,0
+Estonia,EST,false,Multiple rocket launcher (MLRS),0,0
+Estonia,EST,false,Tank,0,0
+Estonia,EST,false,Air defence missile system,0,0
+Estonia,EST,false,Infantry fighting vehicle (IFV),0,0
+Finland,FIN,true,Howitzer (155mm/152mm),0,0
+Finland,FIN,true,Multiple rocket launcher (MLRS),0,0
+Finland,FIN,true,Tank,0,0
+Finland,FIN,true,Air defence missile system,0,0
+Finland,FIN,true,Infantry fighting vehicle (IFV),0,0
+France,FRA,true,Howitzer (155mm/152mm),69,36
+France,FRA,true,Multiple rocket launcher (MLRS),4,4
+France,FRA,true,Tank,0,0
+France,FRA,true,Air defence missile system,2,2
+France,FRA,true,Infantry fighting vehicle (IFV),0,0
+Germany,DEU,true,Howitzer (155mm/152mm),110.33,34
+Germany,DEU,true,Multiple rocket launcher (MLRS),8,8
+Germany,DEU,true,Tank,89.67,52.33
+Germany,DEU,true,Air defence missile system,19,8
+Germany,DEU,true,Infantry fighting vehicle (IFV),204,140
+Greece,GRC,true,Howitzer (155mm/152mm),0,0
+Greece,GRC,true,Multiple rocket launcher (MLRS),0,0
+Greece,GRC,true,Tank,0,0
+Greece,GRC,true,Air defence missile system,0,0
+Greece,GRC,true,Infantry fighting vehicle (IFV),60,60
+Hungary,HUN,false,Howitzer (155mm/152mm),0,0
+Hungary,HUN,false,Multiple rocket launcher (MLRS),0,0
+Hungary,HUN,false,Tank,0,0
+Hungary,HUN,false,Air defence missile system,0,0
+Hungary,HUN,false,Infantry fighting vehicle (IFV),0,0
+Iceland,ISL,true,Howitzer (155mm/152mm),0,0
+Iceland,ISL,true,Multiple rocket launcher (MLRS),0,0
+Iceland,ISL,true,Tank,0,0
+Iceland,ISL,true,Air defence missile system,0,0
+Iceland,ISL,true,Infantry fighting vehicle (IFV),0,0
+Ireland,IRL,true,Howitzer (155mm/152mm),0,0
+Ireland,IRL,true,Multiple rocket launcher (MLRS),0,0
+Ireland,IRL,true,Tank,0,0
+Ireland,IRL,true,Air defence missile system,0,0
+Ireland,IRL,true,Infantry fighting vehicle (IFV),0,0
+Italy,ITA,true,Howitzer (155mm/152mm),76,46
+Italy,ITA,true,Multiple rocket launcher (MLRS),2,0
+Italy,ITA,true,Tank,0,0
+Italy,ITA,true,Air defence missile system,3,1
+Italy,ITA,true,Infantry fighting vehicle (IFV),0,0
+Japan,JPN,true,Howitzer (155mm/152mm),0,0
+Japan,JPN,true,Multiple rocket launcher (MLRS),0,0
+Japan,JPN,true,Tank,0,0
+Japan,JPN,true,Air defence missile system,0,0
+Japan,JPN,true,Infantry fighting vehicle (IFV),0,0
+Latvia,LVA,false,Howitzer (155mm/152mm),6,6
+Latvia,LVA,false,Multiple rocket launcher (MLRS),0,0
+Latvia,LVA,false,Tank,0,0
+Latvia,LVA,false,Air defence missile system,0,0
+Latvia,LVA,false,Infantry fighting vehicle (IFV),0,0
+Lithuania,LTU,false,Howitzer (155mm/152mm),0,0
+Lithuania,LTU,false,Multiple rocket launcher (MLRS),0,0
+Lithuania,LTU,false,Tank,0,0
+Lithuania,LTU,false,Air defence missile system,0,0
+Lithuania,LTU,false,Infantry fighting vehicle (IFV),0,0
+Luxembourg,LUX,true,Howitzer (155mm/152mm),1,0
+Luxembourg,LUX,true,Multiple rocket launcher (MLRS),0,0
+Luxembourg,LUX,true,Tank,0,0
+Luxembourg,LUX,true,Air defence missile system,0,0
+Luxembourg,LUX,true,Infantry fighting vehicle (IFV),0,0
+Malta,MLT,,Howitzer (155mm/152mm),0,0
+Malta,MLT,,Multiple rocket launcher (MLRS),0,0
+Malta,MLT,,Tank,0,0
+Malta,MLT,,Air defence missile system,0,0
+Malta,MLT,,Infantry fighting vehicle (IFV),0,0
+Netherlands,NLD,true,Howitzer (155mm/152mm),23,8
+Netherlands,NLD,true,Multiple rocket launcher (MLRS),0,0
+Netherlands,NLD,true,Tank,103.67,86
+Netherlands,NLD,true,Air defence missile system,1,1
+Netherlands,NLD,true,Infantry fighting vehicle (IFV),294,196
+New Zealand,NZL,true,Howitzer (155mm/152mm),0,0
+New Zealand,NZL,true,Multiple rocket launcher (MLRS),0,0
+New Zealand,NZL,true,Tank,0,0
+New Zealand,NZL,true,Air defence missile system,0,0
+New Zealand,NZL,true,Infantry fighting vehicle (IFV),0,0
+Norway,NOR,true,Howitzer (155mm/152mm),27.33,22
+Norway,NOR,true,Multiple rocket launcher (MLRS),11,3
+Norway,NOR,true,Tank,8,8
+Norway,NOR,true,Air defence missile system,0,0
+Norway,NOR,true,Infantry fighting vehicle (IFV),12,12
+Poland,POL,false,Howitzer (155mm/152mm),18,18
+Poland,POL,false,Multiple rocket launcher (MLRS),0,0
+Poland,POL,false,Tank,318,258
+Poland,POL,false,Air defence missile system,0,0
+Poland,POL,false,Infantry fighting vehicle (IFV),42,42
+Portugal,PRT,true,Howitzer (155mm/152mm),0,0
+Portugal,PRT,true,Multiple rocket launcher (MLRS),0,0
+Portugal,PRT,true,Tank,3,3
+Portugal,PRT,true,Air defence missile system,0,0
+Portugal,PRT,true,Infantry fighting vehicle (IFV),0,0
+South Korea,KOR,true,Howitzer (155mm/152mm),0,0
+South Korea,KOR,true,Multiple rocket launcher (MLRS),0,0
+South Korea,KOR,true,Tank,0,0
+South Korea,KOR,true,Air defence missile system,0,0
+South Korea,KOR,true,Infantry fighting vehicle (IFV),0,0
+Romania,ROU,false,Howitzer (155mm/152mm),0,0
+Romania,ROU,false,Multiple rocket launcher (MLRS),0,0
+Romania,ROU,false,Tank,0,0
+Romania,ROU,false,Air defence missile system,1,1
+Romania,ROU,false,Infantry fighting vehicle (IFV),0,0
+Slovakia,SVK,false,Howitzer (155mm/152mm),0,0
+Slovakia,SVK,false,Multiple rocket launcher (MLRS),0,0
+Slovakia,SVK,false,Tank,0,0
+Slovakia,SVK,false,Air defence missile system,3,3
+Slovakia,SVK,false,Infantry fighting vehicle (IFV),30,30
+Slovenia,SVN,false,Howitzer (155mm/152mm),0,0
+Slovenia,SVN,false,Multiple rocket launcher (MLRS),0,0
+Slovenia,SVN,false,Tank,28,28
+Slovenia,SVN,false,Air defence missile system,0,0
+Slovenia,SVN,false,Infantry fighting vehicle (IFV),35,35
+Spain,ESP,true,Howitzer (155mm/152mm),0,0
+Spain,ESP,true,Multiple rocket launcher (MLRS),0,0
+Spain,ESP,true,Tank,29,29
+Spain,ESP,true,Air defence missile system,8,8
+Spain,ESP,true,Infantry fighting vehicle (IFV),0,0
+Sweden,SWE,true,Howitzer (155mm/152mm),44,26
+Sweden,SWE,true,Multiple rocket launcher (MLRS),0,0
+Sweden,SWE,true,Tank,10,10
+Sweden,SWE,true,Air defence missile system,0,0
+Sweden,SWE,true,Infantry fighting vehicle (IFV),70,0
+Switzerland,CHE,,Howitzer (155mm/152mm),0,0
+Switzerland,CHE,,Multiple rocket launcher (MLRS),0,0
+Switzerland,CHE,,Tank,0,0
+Switzerland,CHE,,Air defence missile system,0,0
+Switzerland,CHE,,Infantry fighting vehicle (IFV),0,0
+Turkiye,TUR,false,Howitzer (155mm/152mm),0,0
+Turkiye,TUR,false,Multiple rocket launcher (MLRS),0,0
+Turkiye,TUR,false,Tank,0,0
+Turkiye,TUR,false,Air defence missile system,0,0
+Turkiye,TUR,false,Infantry fighting vehicle (IFV),0,0
+United Kingdom,GBR,true,Howitzer (155mm/152mm),94,88
+United Kingdom,GBR,true,Multiple rocket launcher (MLRS),6,6
+United Kingdom,GBR,true,Tank,14,14
+United Kingdom,GBR,true,Air defence missile system,13,13
+United Kingdom,GBR,true,Infantry fighting vehicle (IFV),0,0
+United States,USA,true,Howitzer (155mm/152mm),201,198
+United States,USA,true,Multiple rocket launcher (MLRS),41,32
+United States,USA,true,Tank,76,22.5
+United States,USA,true,Air defence missile system,18,9
+United States,USA,true,Infantry fighting vehicle (IFV),305,0
+China,CHN,false,Howitzer (155mm/152mm),0,0
+China,CHN,false,Multiple rocket launcher (MLRS),0,0
+China,CHN,false,Tank,0,0
+China,CHN,false,Air defence missile system,0,0
+China,CHN,false,Infantry fighting vehicle (IFV),0,0
+Taiwan,TWN,false,Howitzer (155mm/152mm),0,0
+Taiwan,TWN,false,Multiple rocket launcher (MLRS),0,0
+Taiwan,TWN,false,Tank,0,0
+Taiwan,TWN,false,Air defence missile system,0,0
+Taiwan,TWN,false,Infantry fighting vehicle (IFV),0,0
+India,IND,false,Howitzer (155mm/152mm),0,0
+India,IND,false,Multiple rocket launcher (MLRS),0,0
+India,IND,false,Tank,0,0
+India,IND,false,Air defence missile system,0,0
+India,IND,false,Infantry fighting vehicle (IFV),0,0

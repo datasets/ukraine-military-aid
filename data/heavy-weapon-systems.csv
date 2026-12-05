@@ -1,0 +1,313 @@
+donor,iso3,weapon_type,category,system,units_allocated,units_delivered,entries,entries_number_undisclosed
+United Kingdom,GBR,105mm howitzer,,L119 105mm howitzer,72,72,2,0
+United States,USA,105mm howitzer,,105mm howitzer,72,20,4,0
+Portugal,PRT,105mm howitzer,,M101 105mm howitzer,18,0,2,0
+Lithuania,LTU,105mm howitzer,,M101 105mm howitzer,9,9,1,0
+Lithuania,LTU,105mm howitzer,,M50 105mm howitzer,9,9,1,0
+Spain,ESP,105mm howitzer,,OTO Melara Mod 56 Towed Howitzer 105/14,6,6,1,0
+Estonia,EST,122mm howitzer,,D-30 howitzer,24,0,1,0
+Estonia,EST,122mm howitzer,,D-30 Howitzer,9,9,1,0
+Bulgaria,BGR,122mm howitzer,,2S1 Gvozdika,0,0,1,1
+Denmark,DNK,122mm howitzer,,2S1 Gvozdika,0,0,1,1
+Czechia,CZE,122mm MLRS,Multiple rocket launcher (MLRS),RM-70 multiple rocket launcher,12,12,1,0
+Germany,DEU,127mm MLRS,Multiple rocket launcher (MLRS),Mars II,5,5,2,0
+Czechia,CZE,152mm howitzer,Howitzer (155mm/152mm),Dana Howitzer,13,13,1,0
+United States,USA,155mm howitzer,Howitzer (155mm/152mm),M777 howitzer,183,180,8,0
+United Kingdom,GBR,155mm howitzer,Howitzer (155mm/152mm),AS-90 howitzer,66,60,4,0
+Italy,ITA,155mm howitzer,Howitzer (155mm/152mm),M109 A3GM 155mm howitzer,60,30,2,0
+France,FRA,155mm howitzer,Howitzer (155mm/152mm),CAESAR artillery howitzer,54,30,6,1
+Germany,DEU,155mm howitzer,Howitzer (155mm/152mm),RCH-155 self propelled howitzer,54,0,3,0
+Germany,DEU,155mm howitzer,Howitzer (155mm/152mm),Panzerhaubitze 2000,44,25,5,0
+Sweden,SWE,155mm howitzer,Howitzer (155mm/152mm),Archer self-propelled artillery system,44,26,3,0
+United Kingdom,GBR,155mm howitzer,Howitzer (155mm/152mm),M109 155mm howitzer,28,28,1,0
+Estonia,EST,155mm howitzer,Howitzer (155mm/152mm),FH70 155mm howitzer,24,0,1,0
+Norway,NOR,155mm howitzer,Howitzer (155mm/152mm),M109 A3GM 155mm howitzer,22,22,1,0
+Denmark,DNK,155mm howitzer,Howitzer (155mm/152mm),CAESAR artillery howitzer,19,19,2,1
+Denmark,DNK,155mm howitzer,Howitzer (155mm/152mm),Bohdana self-propelled howitzer,18,18,1,0
+Poland,POL,155mm howitzer,Howitzer (155mm/152mm),AHS Krab self-propelled howitzer,18,18,1,0
+United States,USA,155mm howitzer,Howitzer (155mm/152mm),M109 A3GM 155mm howitzer,18,18,1,0
+France,FRA,155mm howitzer,Howitzer (155mm/152mm),TRF1 howitzer,15,6,1,0
+Netherlands,NLD,155mm howitzer,Howitzer (155mm/152mm),DITA howitzer,15,0,2,0
+Italy,ITA,155mm howitzer,Howitzer (155mm/152mm),FH70 155mm howitzer,10,10,1,0
+Netherlands,NLD,155mm howitzer,Howitzer (155mm/152mm),Panzerhaubitze 2000,8,8,2,0
+Germany,DEU,155mm howitzer,Howitzer (155mm/152mm),M109 155mm howitzer,7,7,1,0
+Australia,AUS,155mm howitzer,Howitzer (155mm/152mm),M777 howitzer,6,6,1,0
+Italy,ITA,155mm howitzer,Howitzer (155mm/152mm),Panzerhaubitze 2000,6,6,1,0
+Latvia,LVA,155mm howitzer,Howitzer (155mm/152mm),M109 A3GM 155mm howitzer,6,6,1,0
+Denmark,DNK,155mm howitzer,Howitzer (155mm/152mm),Zusana-2 howitzer,5.33,0,1,0
+Germany,DEU,155mm howitzer,Howitzer (155mm/152mm),Zusana-2 howitzer,5.33,2,1,0
+Norway,NOR,155mm howitzer,Howitzer (155mm/152mm),Zusana-2 howitzer,5.33,0,1,0
+Canada,CAN,155mm howitzer,Howitzer (155mm/152mm),M777 howitzer,4,4,1,0
+Luxembourg,LUX,155mm howitzer,Howitzer (155mm/152mm),CAESAR artillery howitzer,1,0,1,0
+Denmark,DNK,155mm howitzer,Howitzer (155mm/152mm),M109 A3GM 155mm howitzer,0,0,1,1
+United States,USA,227mm MLRS,Multiple rocket launcher (MLRS),HIMARS 142 multiple rocket launcher,41,32,8,0
+Norway,NOR,227mm MLRS,Multiple rocket launcher (MLRS),M270 weapon system (Norway),11,3,2,0
+United Kingdom,GBR,227mm MLRS,Multiple rocket launcher (MLRS),M270 weapon system,6,6,2,0
+France,FRA,227mm MLRS,Multiple rocket launcher (MLRS),M270 weapon system,4,4,2,0
+Germany,DEU,227mm MLRS,Multiple rocket launcher (MLRS),HIMARS 142 multiple rocket launcher,3,3,1,0
+Italy,ITA,227mm MLRS,Multiple rocket launcher (MLRS),M270 weapon system,2,0,1,0
+Lithuania,LTU,Air Search Radar,,AMBER 1800 radar systems,0,0,1,1
+Germany,DEU,Air-to-air missile (AAM),,AIM-9L/I-1 Sidewinder missiles,0,0,1,1
+Germany,DEU,Ammunition for heavy weapon,,Leopard ammunition,0,0,1,1
+Germany,DEU,Ammunition for heavy weapon,,MARDER ammunition round,0,0,1,1
+Germany,DEU,Anti-aircraft surface-to-air missile (SAM) system (long-range),Air defence missile system,Patriot air defense battery,5,5,4,0
+Italy,ITA,Anti-aircraft surface-to-air missile (SAM) system (long-range),Air defence missile system,SAMP/T anti-air missile defense system,3,1,3,0
+United States,USA,Anti-aircraft surface-to-air missile (SAM) system (long-range),Air defence missile system,Patriot air defense battery,3,1,4,0
+Netherlands,NLD,Anti-aircraft surface-to-air missile (SAM) system (long-range),Air defence missile system,Patriot air defense battery,1,1,1,0
+Romania,ROU,Anti-aircraft surface-to-air missile (SAM) system (long-range),Air defence missile system,Patriot air defense battery,1,1,1,0
+Slovakia,SVK,Anti-aircraft surface-to-air missile (SAM) system (long-range),Air defence missile system,S-300 air defence system,1,1,1,0
+Norway,NOR,Anti-aircraft surface-to-air missile (SAM) system (long-range),Air defence missile system,Patriot air defense battery,0,0,2,1
+Germany,DEU,Anti-aircraft surface-to-air missile (SAM) system (medium-range),Air defence missile system,Iris-T SLM air defence system,14,3,7,1
+Spain,ESP,Anti-aircraft surface-to-air missile (SAM) system (medium-range),Air defence missile system,HAWK air defense system,7,7,3,0
+United States,USA,Anti-aircraft surface-to-air missile (SAM) system (medium-range),Air defence missile system,HAWK air defense system,2,0,2,1
+Spain,ESP,Anti-aircraft surface-to-air missile (SAM) system (medium-range),Air defence missile system,Aspide battery,1,1,1,0
+Italy,ITA,Anti-aircraft surface-to-air missile (SAM) system (medium-range),Air defence missile system,Spada anti-air missile defense system,0,0,1,1
+Netherlands,NLD,Anti-aircraft surface-to-air missile (SAM) system (medium-range),Air defence missile system,HAWK air defense system,0,0,1,1
+Norway,NOR,Anti-aircraft surface-to-air missile (SAM) system (medium-range),Air defence missile system,Iris-T SLM air defence system,0,0,1,1
+United States,USA,Anti-aircraft surface-to-air missile (SAM) system (point-defense),,Avenger air defense system,20,8,4,1
+United Kingdom,GBR,Anti-aircraft surface-to-air missile (SAM) system (point-defense),,Stormer Armored vehicle with Starstreak anti-air missile launchers,6,6,1,0
+Italy,ITA,Anti-aircraft surface-to-air missile (SAM) system (point-defense),,Skyguard anti-air missile defense system,0,0,1,1
+Czechia,CZE,Anti-aircraft surface-to-air missile (SAM) system (short-range),Air defence missile system,2K12 KUB,16,16,1,0
+United Kingdom,GBR,Anti-aircraft surface-to-air missile (SAM) system (short-range),Air defence missile system,RAVEN Ground Based Air Defence System,13,13,1,0
+United States,USA,Anti-aircraft surface-to-air missile (SAM) system (short-range),Air defence missile system,National Advanced Surface-to-Air Missile System (NASAMS),13,8,4,0
+France,FRA,Anti-aircraft surface-to-air missile (SAM) system (short-range),Air defence missile system,Crotale air-defense system,2,2,1,0
+Slovakia,SVK,Anti-aircraft surface-to-air missile (SAM) system (short-range),Air defence missile system,2K12 KUB,2,2,1,0
+Canada,CAN,Anti-aircraft surface-to-air missile (SAM) system (short-range),Air defence missile system,National Advanced Surface-to-Air Missile System (NASAMS),1,1,1,0
+Norway,NOR,Anti-aircraft surface-to-air missile (SAM) system (short-range),Air defence missile system,National Advanced Surface-to-Air Missile System (NASAMS),0,0,1,1
+Spain,ESP,"Anti-aircraft surface-to-air missile (SAM) system, spare parts",,HAWK firing unit,6,0,1,0
+Norway,NOR,"Anti-aircraft surface-to-air missile (SAM) system, spare parts",,NASAMS firing unit,4,2,2,0
+Lithuania,LTU,"Anti-aircraft surface-to-air missile (SAM) system, spare parts",,NASAMS launcher,2,2,1,0
+Norway,NOR,"Anti-aircraft surface-to-air missile (SAM) system, spare parts",,NASAMS launcher,2,0,1,0
+United States,USA,"Anti-aircraft surface-to-air missile (SAM) system, spare parts",,HAWK firing unit,0,0,1,1
+Belgium,BEL,Anti-aircraft system,,Cerberus anti-craft missile system (C-UAS),20,0,1,0
+United Kingdom,GBR,Anti-aircraft system,,unspecified anti-Shahed remotely guided air defense turret (Estonia),20,0,1,0
+United States,USA,Anti-aircraft system,,VAMPIRE Counter-Unmanned Aerial System,14,0,1,0
+United Kingdom,GBR,Anti-aircraft system,,Gravehawk Air-Defence System,9.5,2,2,0
+Denmark,DNK,Anti-aircraft system,,TRIDON Mk2,0,0,1,1
+Lithuania,LTU,Anti-aircraft system,,Counter-unmanned aerial system,0,0,1,1
+Sweden,SWE,Anti-aircraft system,,TRIDON Mk2,0,0,2,2
+United Kingdom,GBR,Anti-aircraft system,,Unspecified Air-Defense System (UK),0,0,3,3
+United States,USA,Anti-aircraft system,,counter-unmanned aerial system,0,0,1,1
+United States,USA,Anti-aircraft system,,Counter-unmanned aerial system,0,0,5,5
+United States,USA,Anti-aircraft system,,Counter-Unmanned Aerial System,0,0,1,1
+Czechia,CZE,Anti-aircraft weapon,,unkown AA gun,435,435,2,0
+Germany,DEU,Anti-aircraft weapon,,Kinetic Defence Vehicle,16,16,1,0
+Germany,DEU,Anti-aircraft weapon,,SKYNEX air defence system,4,2,2,0
+Belgium,BEL,Anti-aircraft weapon,,unspecified anti-aircraft artillery (BEL),0,0,1,1
+United States,USA,Anti-ship missle system,,Harpoon coastal defense missile system,2,2,1,0
+Denmark,DNK,Anti-ship missle system,,Harpoon coastal defense missile system,1,1,1,0
+Sweden,SWE,Anti-ship missle system,,RBS 17 anti-ship missile system,1,1,1,0
+Norway,NOR,Armored Engineer Vehicle,,M189 Ingenieurpanservogn,3,3,1,0
+United States,USA,Armored Personnel Carrier (APC),,M113 armored personnel carrier,800,200,5,0
+Canada,CAN,Armored Personnel Carrier (APC),,Roshel Senator 4x4 armored personnel carrier,591,208,3,0
+Italy,ITA,Armored Personnel Carrier (APC),,M113 armored personnel carrier,424,11,2,0
+United States,USA,Armored Personnel Carrier (APC),,Stryker Armored Personnel Carrier,400,90,4,0
+France,FRA,Armored Personnel Carrier (APC),,VAB Armored Personnel Carrier,284,284,4,1
+United Kingdom,GBR,Armored Personnel Carrier (APC),,Husky TSV,160,160,1,0
+United States,USA,Armored Personnel Carrier (APC),,M1117 Armored Security Vehicles,151,0,1,0
+Bulgaria,BGR,Armored Personnel Carrier (APC),,BTR-60,100,100,1,0
+United States,USA,Armored Personnel Carrier (APC),,M113 Armored Personnel Carrier,100,0,1,0
+Lithuania,LTU,Armored Personnel Carrier (APC),,M113 armored personnel carrier,86,72,7,1
+Germany,DEU,Armored Personnel Carrier (APC),,unspecified Armored Personnel Carrier (Germany),66,66,1,0
+Portugal,PRT,Armored Personnel Carrier (APC),,M113 armored personnel carrier,59,28,5,0
+United States,USA,Armored Personnel Carrier (APC),,Stryker armored personnel carrier,57,0,2,0
+Australia,AUS,Armored Personnel Carrier (APC),,M113 armored personnel carrier,56,28,3,0
+Canada,CAN,Armored Personnel Carrier (APC),,unspecified armored vehicles (Canada),50,0,3,0
+Denmark,DNK,Armored Personnel Carrier (APC),,M113 armored personnel carrier,50,50,1,0
+Norway,NOR,Armored Personnel Carrier (APC),,M548/NM119 amphibious carrier,50,0,1,0
+Latvia,LVA,Armored Personnel Carrier (APC),,Patria 6×6,42,42,1,0
+Spain,ESP,Armored Personnel Carrier (APC),,M113 armored personnel carrier,42,20,6,3
+Canada,CAN,Armored Personnel Carrier (APC),,Armored Combat Support Vehicles (ACSV),39,39,1,0
+United Kingdom,GBR,Armored Personnel Carrier (APC),,BvS 10,39,39,1,0
+United Kingdom,GBR,Armored Personnel Carrier (APC),,FV103 Spartan,35,35,1,0
+Netherlands,NLD,Armored Personnel Carrier (APC),,BvS 10,28,28,1,0
+Norway,NOR,Armored Personnel Carrier (APC),,M113 armored personnel carrier,20,20,1,0
+Norway,NOR,Armored Personnel Carrier (APC),,XA-185 Sisu APC,18,18,1,0
+Belgium,BEL,Armored Personnel Carrier (APC),,M113 armored personnel carrier,13.33,3.33,1,0
+Luxembourg,LUX,Armored Personnel Carrier (APC),,M113 armored personnel carrier,13.33,3.33,1,0
+Netherlands,NLD,Armored Personnel Carrier (APC),,M113 armored personnel carrier,13.33,3.33,1,0
+Germany,DEU,Armored Personnel Carrier (APC),,All Terrain Tracked Carrier Warthog (command vehicle),10,9,1,0
+Germany,DEU,Armored Personnel Carrier (APC),,All Terrain Tracked Carrier Warthog Ambulance,10,0,1,0
+United States,USA,Armored Personnel Carrier (APC),,Unspecified Command Post Carrier,10,4,2,0
+Norway,NOR,Armored Personnel Carrier (APC),,XA-186 Sisu APC,6,6,1,0
+Germany,DEU,Armored Personnel Carrier (APC),,All Terrain Tracked Carrier Warthog (repair and recovery vehicle),5,5,1,0
+Portugal,PRT,Armored Personnel Carrier (APC),,M577 command post carrier,2,0,1,0
+Canada,CAN,Armored Personnel Carrier (APC),,Bison armoured vehicle,0,0,1,1
+Canada,CAN,Armored Personnel Carrier (APC),,M113 armored personnel carrier,0,0,1,1
+France,FRA,Armored Personnel Carrier (APC),,Bastion APC,0,0,1,1
+Lithuania,LTU,Armored Personnel Carrier (APC),,M577 Command Post Carrier,0,0,2,2
+Netherlands,NLD,Armored Reconnaissance,,Fennek reconnaissance vehicles,0,0,1,1
+Latvia,LVA,Armored Reconnaissance Vehicle (ARV),,Unspecified CVR(T),9,0,2,1
+Denmark,DNK,Armored Reconnaissance Vehicle (ARV),,Unspecified Armoured Recovery Vehicle,0,0,1,1
+United Kingdom,GBR,Armored Reconnaissance Vehicle (ARV),,unspecified CVR(T),0,0,1,1
+United States,USA,Armored Recovery Vehicle (ARV),,tactical vehicle to recover equipment,153,0,8,0
+Germany,DEU,Armored Recovery Vehicle (ARV),,mine clearing tank (WISENT 1),65,65,7,0
+Germany,DEU,Armored Recovery Vehicle (ARV),,Bergepanzer 2,33,28,8,0
+Germany,DEU,Armored Recovery Vehicle (ARV),,"mobile, remote controlled and protected mine clearing system",29,25,3,0
+Finland,FIN,Armored Recovery Vehicle (ARV),,Leopard-2R,6,0,2,0
+Germany,DEU,Armored Recovery Vehicle (ARV),,Bergepanzer 3,2,2,1,0
+Canada,CAN,Armored Recovery Vehicle (ARV),,BPz-3 Büffel ARV,1,1,1,0
+Croatia,HRV,Armored Recovery Vehicle (ARV),,mobile and protected mine clearing system,0,0,1,1
+Denmark,DNK,Armored Recovery Vehicle (ARV),,mine clearing tank (WISENT 1),0,0,1,1
+Denmark,DNK,Armored Recovery Vehicle (ARV),,tactical vehicle to recover equipment,0,0,1,1
+United States,USA,Armored Utility Vehicle (AUV),,High mobility multipurpose wheeled vehicle (HMMWV),3999,250,18,3
+United States,USA,Armored Utility Vehicle (AUV),,high mobility multipurpose wheeled vehicle (HMMWV),1000,0,1,0
+United States,USA,Armored Utility Vehicle (AUV),,MaxxPro Mine Resistant Ambush Protected Vehicles,566,40,6,0
+United States,USA,Armored Utility Vehicle (AUV),,Mine Resistant Ambush Protected Vehicle (MRAP),500,0,4,3
+Germany,DEU,Armored Utility Vehicle (AUV),,Mine Resistant Ambush Protected Vehicle (MRAP),400,269,4,0
+Belgium,BEL,Armored Utility Vehicle (AUV),,Lince Armored car,380,80,2,0
+United States,USA,Armored Utility Vehicle (AUV),,armored medical treatment vehicle,300,100,4,0
+Turkiye,TUR,Armored Utility Vehicle (AUV),,BMC Kirpi,200,50,1,0
+United States,USA,Armored Utility Vehicle (AUV),,light tactical vehicle,159,0,4,2
+Spain,ESP,Armored Utility Vehicle (AUV),,VAMTAC 4x4 armored vehicle,121,21,4,1
+Australia,AUS,Armored Utility Vehicle (AUV),,Bushmaster Protected Mobility Vehicles,120,120,5,0
+Belgium,BEL,Armored Utility Vehicle (AUV),,Mercedes 6x6 armored ambulance,50,0,1,0
+Germany,DEU,Armored Utility Vehicle (AUV),,MRAP vehicle DINGO,50,50,1,0
+Czechia,CZE,Armored Utility Vehicle (AUV),,protected vehicle,47,47,1,0
+Germany,DEU,Armored Utility Vehicle (AUV),,protected vehicle,40,40,2,0
+Norway,NOR,Armored Utility Vehicle (AUV),,Iveco LMV,33,33,1,0
+United States,USA,Armored Utility Vehicle (AUV),,ammunition support vehicle,30,0,2,0
+Luxembourg,LUX,Armored Utility Vehicle (AUV),,High mobility multipurpose wheeled vehicle (HMMWV),28,28,1,0
+Canada,CAN,Armored Utility Vehicle (AUV),,IVECO LAV 3,25,0,1,0
+United States,USA,Armored Utility Vehicle (AUV),,Ammunition support vehicle,18,0,2,1
+Germany,DEU,Armored Utility Vehicle (AUV),,Caracal air assault vehicle,15,15,2,0
+Germany,DEU,Armored Utility Vehicle (AUV),,Pionierpanzer Dachs,15,11,2,0
+Norway,NOR,Armored Utility Vehicle (AUV),,IVECO LAV 3,14,14,1,0
+Germany,DEU,Armored Utility Vehicle (AUV),,High mobility multipurpose wheeled vehicle (HMMWV),10,10,1,0
+Luxembourg,LUX,Armored Utility Vehicle (AUV),,Mercedes 6x6 armored ambulance,7,0,1,0
+Luxembourg,LUX,Armored Utility Vehicle (AUV),,Pinzgauer 6x6 armored ambulance,7,0,1,0
+United Kingdom,GBR,Armored Utility Vehicle (AUV),,FV104 Samaritan Armored ambulance,5,5,1,0
+Spain,ESP,Armored Utility Vehicle (AUV),,armored medical treatment vehicle,2,0,1,0
+Denmark,DNK,Armored Utility Vehicle (AUV),,Pionierpanzer Dachs,0,0,1,1
+Italy,ITA,Armored Utility Vehicle (AUV),,Lince Armored car,0,0,1,1
+Spain,ESP,Armored Utility Vehicle (AUV),,protected vehicle,0,0,1,1
+Sweden,SWE,Armored Utility Vehicle (AUV),,Light tactical vehicle,0,0,1,1
+United States,USA,Armored Utility Vehicle (AUV),,MRAP vehicle DINGO,0,0,1,1
+Netherlands,NLD,Combat aircraft,,F-16AM/BM,24,0,2,0
+Denmark,DNK,Combat aircraft,,F-16AM/BM,19,0,1,0
+United States,USA,Combat aircraft,,Mi-17,15,15,2,0
+Slovakia,SVK,Combat aircraft,,MiG-29,13,13,1,0
+Poland,POL,Combat aircraft,,MiG-29,12,10,2,0
+Poland,POL,Combat aircraft,,Mi-24 attack helicopter,10,10,1,0
+Czechia,CZE,Combat aircraft,,Mi-24 attack helicopter,8,8,2,0
+France,FRA,Combat aircraft,,Mirage 2000-5 (second-hand),6,0,1,0
+Norway,NOR,Combat aircraft,,F-16,6,0,2,1
+Slovakia,SVK,Combat aircraft,,Mi-17,4,4,1,0
+Latvia,LVA,Combat aircraft,,Mi-17,2,2,1,0
+Lithuania,LTU,Combat aircraft,,"Light attack aircraft L-39ZA ""Albatros""",0,0,1,1
+United Kingdom,GBR,Counter-drone and air defence equipment,,Unspecified counter-drone and air defence equipment,0,0,1,1
+United States,USA,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),Bradley infantry fighting vehicle,301,0,8,1
+Netherlands,NLD,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),YPR-765 infantry vehicle,294,196,4,0
+Germany,DEU,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),infantry fighting vehicle MARDER,165,140,7,0
+Czechia,CZE,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),BVP-1 infantry fighting vehicle,131,131,2,0
+Denmark,DNK,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),BMP-2,80,80,1,0
+Greece,GRC,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),BMP-1,60,60,3,1
+Sweden,SWE,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),CV90 combat vehicle,50,0,1,0
+Poland,POL,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),BMP-1,42,42,1,0
+Slovenia,SVN,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),M80A infantry fighting vehicle,35,35,1,0
+Germany,DEU,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),M80A infantry fighting vehicle,30,0,1,0
+Slovakia,SVK,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),BMP-1,30,30,1,0
+Denmark,DNK,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),CV9035 MKIIIC,20,0,1,0
+Sweden,SWE,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),CV9035 MKIIIC,20,0,1,0
+Norway,NOR,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),M125A 2 IFV,12,12,1,0
+Germany,DEU,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),AiTO30 FDC,9,0,1,0
+United States,USA,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),Bradley fire support team vehicle,4,0,1,0
+Denmark,DNK,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),CV90 combat vehicle,0,0,1,1
+Denmark,DNK,Infantry fighting vehicle (IFV),Infantry fighting vehicle (IFV),infantry fighting vehicle MARDER,0,0,1,1
+Poland,POL,Main Battle Tank (MBT),Tank,Modified T-72 tank (T-72A/T-72M1/M1R),270,240,2,0
+Czechia,CZE,Main Battle Tank (MBT),Tank,Modified T-72 tank (T-72A/T-72M1/M1R),62,62,2,0
+Denmark,DNK,Main Battle Tank (MBT),Tank,Leopard-1A5,62,35,2,0
+Australia,AUS,Main Battle Tank (MBT),Tank,M1A1 Abrams,49,49,1,0
+Netherlands,NLD,Main Battle Tank (MBT),Tank,overhauled T-72,45,45,1,0
+United States,USA,Main Battle Tank (MBT),Tank,overhauled T-72,45,22.5,1,0
+Germany,DEU,Main Battle Tank (MBT),Tank,Leopard-1A5,41.67,34.33,1,0
+Netherlands,NLD,Main Battle Tank (MBT),Tank,Leopard-1A5,36.67,34,1,0
+Poland,POL,Main Battle Tank (MBT),Tank,PT-91 Twardy,34,4,2,0
+United States,USA,Main Battle Tank (MBT),Tank,M1A1 Abrams,31,0,1,0
+Germany,DEU,Main Battle Tank (MBT),Tank,M-84 tank,30,0,1,0
+Spain,ESP,Main Battle Tank (MBT),Tank,Leopard-2A4,29,29,2,0
+Slovenia,SVN,Main Battle Tank (MBT),Tank,M-55S tank,28,28,1,0
+Denmark,DNK,Main Battle Tank (MBT),Tank,Modified T-72 tank (T-72A/T-72M1/M1R),25,25,2,0
+Germany,DEU,Main Battle Tank (MBT),Tank,Leopard-2A6,18,18,2,0
+Netherlands,NLD,Main Battle Tank (MBT),Tank,Modified T-72 tank (T-72A/T-72M1/M1R),15,0,1,0
+Poland,POL,Main Battle Tank (MBT),Tank,Leopard-2A4,14,14,2,0
+United Kingdom,GBR,Main Battle Tank (MBT),Tank,Challenger 2,14,14,1,0
+Sweden,SWE,Main Battle Tank (MBT),Tank,Leopard-2A5 (Second Hand),10,10,1,0
+Canada,CAN,Main Battle Tank (MBT),Tank,Leopard-2A4,8,8,2,0
+Norway,NOR,Main Battle Tank (MBT),Tank,Leopard-2A4,8,8,1,0
+Denmark,DNK,Main Battle Tank (MBT),Tank,Leopard-2A4,7,7,1,0
+Netherlands,NLD,Main Battle Tank (MBT),Tank,Leopard-2A4,7,7,1,0
+Portugal,PRT,Main Battle Tank (MBT),Tank,Leopard-2A6,3,3,1,0
+Belgium,BEL,Main Battle Tank (MBT),Tank,Leopard-1,1,0,1,0
+United Kingdom,GBR,Main Battle Tank (MBT),Tank,overhauled T-72,0,0,1,1
+United Kingdom,GBR,Military equipment,,unspecified military vehicle,70,0,1,0
+Estonia,EST,Military equipment,,unspecified military vehicle,0,0,1,1
+Sweden,SWE,Military equipment,,unspecified military vehicle,0,0,1,1
+Netherlands,NLD,Mine Vessels,,Alkmaar class mine hunter,2,0,1,0
+Belgium,BEL,Mine Vessels,,Mine hunter Tripartite-class (Belgium-France-Netherlands),1,0,1,0
+Sweden,SWE,Missile system,,Long-range strike system,0,0,1,1
+United States,USA,Mortar,,120mm mortar system,67,20,3,0
+Lithuania,LTU,Mortar,,120mm mortar system,30,30,2,0
+France,FRA,Mortar,,MO-120 RT,10,10,1,0
+Belgium,BEL,Mortar,,MO-120 RT,4,4,1,0
+Denmark,DNK,Mortar,,120mm mortar system,0,0,1,1
+Estonia,EST,Mortar,,mortar (Estonia),0,0,1,1
+Netherlands,NLD,Mortar,,120mm mortar system,0,0,1,1
+Germany,DEU,non combat military vehicle,,Bandvagn 206 tracked all-terrain vehicles,73,73,3,0
+United Kingdom,GBR,non combat military vehicle,,Bandvagn 206 tracked all-terrain vehicles,39,39,1,0
+Belgium,BEL,non combat military vehicle,,Bandvagn 206 tracked all-terrain vehicles,0,0,1,1
+Germany,DEU,overhaul/repair,,M113's refitting (collab with Danemark),54,54,1,0
+United Kingdom,GBR,overhaul/repair,,Barrel >100mm,0,150,1,1
+Germany,DEU,Part of anti-aircraft surface-to-air missile (SAM) system,,Patriot air defense launcher,6,4,3,1
+Netherlands,NLD,Part of anti-aircraft surface-to-air missile (SAM) system,,Patriot air defense launcher,2,0,1,0
+United Kingdom,GBR,Patrol and coastal combatants,,unspecified raiding craft and dive boat,60,60,1,0
+United States,USA,Patrol and coastal combatants,,Mark VI Patrol boat,20,0,2,0
+United States,USA,Patrol and coastal combatants,,unmanned coastal defense vessel,0,0,1,1
+United Kingdom,GBR,Protected Patrol Vehicle (PPV),,"Mastiff 6x6, Wolfhound and Husky Armored vehicle",80,80,1,0
+Estonia,EST,Protected Patrol Vehicle (PPV),,Mamba 4x4 Armored vehicle,7,7,1,0
+United States,USA,Radar or imagery systems,,multi-mission radar,74,0,4,1
+United States,USA,Radar or imagery systems,,counter artillery radar,35,5,2,0
+United States,USA,Radar or imagery systems,,AN/MPQ-64 Sentinel air surveillance radar,12,4,5,1
+Sweden,SWE,Radar or imagery systems,,ARTHUR artillery reconnaissance radar,5,0,1,0
+Netherlands,NLD,Radar or imagery systems,,VERA-NG radar system,4,0,1,0
+Norway,NOR,Radar or imagery systems,,ARTHUR artillery reconnaissance radar,3,0,1,0
+United States,USA,Radar or imagery systems,,counter battery systems,2,2,1,0
+France,FRA,Radar or imagery systems,,Ground Master 200,1,1,1,0
+EU institutions (Commission and Council),,Radar or imagery systems,,Radar,0,0,1,1
+Germany,DEU,Radar or imagery systems,,multi-mission radar,0,0,1,1
+United Kingdom,GBR,Radar or imagery systems,,artillery radar,0,0,1,1
+United Kingdom,GBR,Radar or imagery systems,,weapon locating radar system,0,0,1,1
+Slovenia,SVN,Self-propelled anti-aircraft weapon,,anti-aircraft gun,200,200,1,0
+United Kingdom,GBR,Self-propelled anti-aircraft weapon,,anti-aircraft gun,125,0,1,0
+Netherlands,NLD,Self-propelled anti-aircraft weapon,,Toyota off-road vehicle with paired KPVT machine gun,100,100,1,0
+Germany,DEU,Self-propelled anti-aircraft weapon,,Gepard rapid-fire armored vehicle,70,60,6,0
+Lithuania,LTU,Self-propelled anti-aircraft weapon,,Bofors L70 anti-aircraft gun,36,36,1,0
+Netherlands,NLD,Self-propelled anti-aircraft weapon,,Bofors L70 anti-aircraft gun,20,0,2,0
+Belgium,BEL,Self-propelled anti-aircraft weapon,,Gepard rapid-fire armored vehicle,15,0,1,0
+United States,USA,Self-propelled anti-aircraft weapon,,mobile c-UAS laser-guided rocket system,10,0,1,0
+United States,USA,Self-propelled anti-aircraft weapon,,Counter-unmanned aerial system 30mm gun truck,9,0,1,0
+Latvia,LVA,Self-propelled anti-aircraft weapon,,anti-aircraft gun,0,0,1,1
+Poland,POL,Self-propelled anti-aircraft weapon,,Automatic anti-aircraft gun S-60,0,0,1,1
+Spain,ESP,Self-propelled anti-aircraft weapon,,anti-aircraft gun,0,0,1,1
+United States,USA,Self-propelled anti-aircraft weapon,,anti-aircraft gun,0,0,1,1
+Germany,DEU,Spare Parts,,IRIS-T SLS launcher,36,0,1,0
+Germany,DEU,Spare Parts,,Iris-T SLS launcher,14,2,2,0
+Sweden,SWE,Tracked armoured personnel carrier,,PBV 302 armored personnel carrier,200,0,1,0
+Latvia,LVA,Transport aircraft,,Mi-2,2,2,1,0
+Slovakia,SVK,Transport aircraft,,Mi-2,1,1,1,0
+Spain,ESP,unknown howitzer,,howitzer,0,0,1,1
+Denmark,DNK,unspecified air defence system,,unspecified air defence system,0,0,1,1
+EU institutions (Commission and Council),,unspecified air defence system,,Air defence system,0,0,1,1
+Poland,POL,unspecified air-to-air missile,,Air-to-air missile (Poland),44,44,1,0
+Poland,POL,unspecified Armored vehicle,,Armored Vehicle (Poland),544,544,2,0
+United Kingdom,GBR,unspecified Armored vehicle,,Armored vehicle (UK),200,0,2,1
+Canada,CAN,unspecified Armored vehicle,,Armored vehicle,35,0,1,0
+Poland,POL,unspecified Armored vehicle,,Armored vehicle (Poland),0,0,1,1
+Poland,POL,unspecified Artillery system,,Artillery System (Poland),119,119,2,0
+Germany,DEU,Vehicle Launched Bridge (VLB),,BIBER bridge-laying tank,27,27,3,0
+Netherlands,NLD,Vehicle Launched Bridge (VLB),,bridge-laying Leopard 1 tanks,5,0,1,0
+Norway,NOR,Vehicle Launched Bridge (VLB),,Leguan bridge laying tank,4,4,1,0
+Denmark,DNK,Vehicle Launched Bridge (VLB),,BIBER bridge-laying tank,0,0,1,1
+Netherlands,NLD,Vessel,,Vessels,49,0,1,0
+Norway,NOR,Vessel,,Vessels,0,0,1,1
+France,FRA,Wheeled Assault Gun (ASLT),,AMX-10 RC,38,38,3,1
