@@ -1,7 +1,7 @@
 {
   "name": "ukraine-military-aid",
   "title": "Military Aid to Ukraine by Donor",
-  "description": "Military, financial and humanitarian aid to Ukraine from 41 governments and the EU since 2022, with heavy weapons by system. Military aid allocated tops €195 billion: the US a third, but European donors about 94% since 2025.",
+  "description": "Since January 2025 European donors have given 94% of new military aid to Ukraine, while US allocations all but stopped. Military, financial and humanitarian aid from 41 governments and the EU since 2022, about €195 billion of it military, with heavy weapons by system, from the Kiel Institute's Ukraine Support Tracker.",
   "status": "monitored",
   "keywords": [
     "military aid to Ukraine",
@@ -437,59 +437,8 @@
   ],
   "views": [
     {
-      "name": "military-aid-by-donor",
-      "title": "Military aid to Ukraine by donor since 2022",
-      "description": "Military aid allocated, € billion, top 15 donors. The US allocated about €65 billion, a third of the €196 billion total. Germany (€25 billion), the UK (€17 billion) and the EU's own institutions (€16 billion) follow; European donors together allocated nearly two-thirds.",
-      "resourceName": "aid-by-donor",
-      "specType": "plot",
-      "spec": {
-        "height": 420,
-        "marginLeft": 200,
-        "filter": {
-          "field": "military_allocated_rank",
-          "lte": 15
-        },
-        "x": {
-          "label": "€ billion",
-          "tickFormat": ",d",
-          "domain": [
-            0,
-            70
-          ]
-        },
-        "y": {
-          "grid": false
-        },
-        "marks": [
-          {
-            "type": "barX",
-            "x": "military_allocated",
-            "y": "donor",
-            "fill": "#111827",
-            "sort": "military_allocated"
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "military_allocated": 64.96,
-                "donor": "United States",
-                "label": "€65bn"
-              }
-            ],
-            "x": "military_allocated",
-            "y": "donor",
-            "text": "label",
-            "textAnchor": "start",
-            "dx": 4,
-            "fontSize": 11
-          }
-        ]
-      }
-    },
-    {
       "name": "military-aid-over-time",
-      "title": "Military aid to Ukraine since 2022: US and the rest",
+      "title": "US military aid to Ukraine all but stopped in 2025; Europe kept going",
       "description": "Cumulative military aid allocated, € billion. Until early 2025 the US and all other donors allocated about the same. US allocations then all but stopped at about €65 billion, while other donors, mostly European, kept going and passed €125 billion by late 2026.",
       "resourceName": "aid-by-month",
       "specType": "plot",
@@ -585,14 +534,65 @@
       }
     },
     {
+      "name": "military-aid-by-donor",
+      "title": "The US gave a third of all military aid to Ukraine, more than the next three donors combined",
+      "description": "Military aid allocated, € billion, top 15 donors. The US allocated about €65 billion, a third of the €196 billion total. Germany (€25 billion), the UK (€17 billion) and the EU's own institutions (€16 billion) follow; European donors together allocated nearly two-thirds.",
+      "resourceName": "aid-by-donor",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 300,
+        "filter": {
+          "field": "military_allocated_rank",
+          "lte": 15
+        },
+        "x": {
+          "label": "€ billion",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            70
+          ]
+        },
+        "y": {
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "military_allocated",
+            "y": "donor",
+            "fill": "#111827",
+            "sort": "military_allocated"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "military_allocated": 64.96,
+                "donor": "United States",
+                "label": "€65bn"
+              }
+            ],
+            "x": "military_allocated",
+            "y": "donor",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 4,
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    {
       "name": "artillery-by-system",
-      "title": "Howitzers and rocket launchers allocated to Ukraine",
+      "title": "The American M777 is the howitzer Ukraine has been sent most",
       "description": "Units allocated (grey) and confirmed delivered (black), top 12 systems, all donors. The M777 leads with about 190, then the M109 (about 140) and the Caesar (74: France 54, Denmark 19, Luxembourg 1). HIMARS counts 44. Counts are lower bounds: many entries give no number.",
       "resourceName": "artillery-by-system",
       "specType": "plot",
       "spec": {
         "height": 380,
-        "marginLeft": 100,
+        "marginLeft": 200,
         "filter": {
           "field": "rank",
           "lte": 12
