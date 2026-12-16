@@ -494,8 +494,8 @@
             "x": "month",
             "y": "y",
             "text": "label",
-            "textAnchor": "start",
-            "dx": 6,
+            "textAnchor": "end",
+            "dx": -6,
             "fontSize": 11
           },
           {
