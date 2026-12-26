@@ -8,6 +8,10 @@ Governments had allocated about €196 billion of military aid to Ukraine betwee
 - **Small countries gave the most for their size.** Denmark's military aid allocated from 2022 to October 2026 adds up to about 3.2% of its 2021 GDP and Estonia's to 2.9%; the US's to about 0.3%. All donor governments together allocated about 0.27% of their 2021 GDP in military aid, spread over nearly five years.
 - **Pledges run ahead of delivery.** Donors had committed about €590 billion in all aid, half as much again as the €400 billion allocated.
 
+## Stories from this data
+
+- [Small for donors, big for Ukraine: the West's military aid in numbers](https://datahub.io/blog/west-military-aid-ukraine): Over nearly five years, military aid to Ukraine came to under half of one percent of a single year's GDP for the countries that gave it.
+
 ## Data
 
 Six CSV files built from release 32 of the Kiel Institute's Ukraine Support Tracker, which covers 24 January 2022 to 31 October 2026. Money is in € billion at current prices.
