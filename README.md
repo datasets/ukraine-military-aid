@@ -45,4 +45,4 @@ Licence: the Kiel Institute's terms of use apply ([legal notice](https://www.kie
 
 ## Upkeep
 
-This dataset is updated quarterly, when Kiel publishes a new release (every few months). A GitHub Actions job checks the tracker page on the 12th of each month and downloads the current workbook. If the data changed, the rebuilt files go to a review branch with an issue, not straight to the main branch, so the dated figures above and in the chart descriptions can be updated and checked first. The build fails, and publishes nothing, if a sheet or column it needs moves or the totals stop adding up.
+This dataset is updated quarterly, when Kiel publishes a new release (every few months). A GitHub Actions job checks the tracker page on the 12th of each month and downloads the current workbook. If the data changed, the job commits the rebuilt files to the main branch and opens an issue asking for the dated figures above and in the chart descriptions to be updated and checked. The build fails, and publishes nothing, if a sheet or column it needs moves or the totals stop adding up.
